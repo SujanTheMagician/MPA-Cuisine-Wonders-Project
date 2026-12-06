@@ -1,0 +1,51 @@
+/* MPA Cuisine Wonders — responsive rules */
+
+@media (max-width: 1024px) {
+  .section { padding: 64px 0; }
+  .about, .booking { gap: 36px; }
+  .hero { gap: 28px; }
+}
+
+@media (max-width: 900px) {
+  .nav-toggle { display: inline-grid; }
+  .nav-list {
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 2px;
+    padding: 10px 20px 22px;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+  }
+  .nav-list[data-open='false'] { display: none; }
+  .nav-list .nav-link { display: block; padding: 12px 8px; border-radius: var(--radius-sm); font-size: 1rem; }
+  .site-header { position: sticky; }
+  .navbar { position: relative; }
+
+  .hero { grid-template-columns: 1fr; padding-top: 44px; }
+  .hero-art { order: -1; }
+  .hero-img { width: min(72%, 340px); }
+  .about, .booking, .contact { grid-template-columns: 1fr; }
+  .about-media { order: -1; }
+  .about-img { max-height: 340px; }
+  .service-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+  .container { width: min(100% - 28px, var(--container)); }
+  .section { padding: 52px 0; }
+  .hero { padding: 32px 0 56px; }
+  .hero-stats { gap: 22px; flex-wrap: wrap; }
+  .hero-stats dd { font-size: 1rem; }
+  .menu-search input { width: 100%; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .booking-panel { padding: 20px; }
+  .field-row { grid-template-columns: 1fr; }
+  .site-footer { justify-content: center; text-align: center; }
+  .cart-drawer { width: 100%; }
+  .toast { left: 14px; right: 14px; transform: translateY(20px); border-radius: var(--radius-sm); text-align: center; }
+  .toast.is-visible { transform: translateY(0); }
+}
+
+@media (max-width: 380px) {
+  .filter-tab { padding: 8px 14px; font-size: 0.85rem; }
+}

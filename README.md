@@ -1,52 +1,93 @@
-# MPA Cuisine Wonders (Foodhub Restaurant Website)
+# MPA Cuisine Wonders
 
-Welcome to the MPA Cuisine Wonders repository. This project was built using a structured, role-driven approach to ensure clear focus, maintainable code, and a highly polished core user experience.
+A single-page site for a Chennai restaurant serving street-food classics — Burmese-style
+Atho, Egg Bhejo, Kothu Parotta, Chicken 65 — alongside biryani, filter coffee and a few
+Chettinad mains.
 
-## Step 1: The Role – Frontend Developer
-This project was approached strictly from a **Frontend Developer** perspective. By establishing this role from day one, the scope of the project remained crystal clear: deliver a responsive, accessible, and visually engaging user interface for restaurant patrons.
+Built with plain HTML, CSS and JavaScript. No framework, no build step, no backend:
+the menu, the takeaway order and the table booking all run in the browser and persist in
+`localStorage`.
 
-**The Frontend Toolkit:**
-* **HTML5 (52.1%):** Structured the semantic foundation of the website to ensure accessibility and clear content hierarchy.
-* **CSS3 (45.1%):** Implemented modern, responsive layouts using Flexbox and Grid, ensuring the site looks great on everything from mobile phones to ultra-wide monitors.
-* **JavaScript (2.8%):** Used lightweight, vanilla JS for essential interactive elements, avoiding the bloat of heavy frameworks for a purely UI-focused build.
+## What it does
 
-## Step 2: The Problem Statement
-> *"Food enthusiasts need a fast, visually clean, and intuitive platform to browse local restaurant menus and book tables without fighting through a slow or cluttered interface."*
+- **Menu** — 14 dishes with price, veg/non-veg marking and a description, filtered by
+  category (street food, starters, mains, desserts, drinks) and searchable by name.
+- **Takeaway order** — add dishes, change quantities, see the running total, then place the
+  order and get a reference code. The order survives a page reload.
+- **Table booking** — name, phone (validated as an Indian mobile number), date (today to 90
+  days ahead), time slot, party size and notes, with inline error messages and a confirmation
+  panel showing the reference.
+- **Accessible by default** — skip link, semantic landmarks, labelled controls, live regions
+  for menu/cart/booking updates, `aria-expanded` on the mobile menu, visible focus rings and
+  `prefers-reduced-motion` support.
+- **Responsive** — one layout from 360 px phones to wide desktop.
 
-This single sentence is the anchor of the project. Every feature, layout decision, and line of code traces back to solving this exact pain point. If a feature didn't help a user quickly find what they were craving—whether they are looking for gourmet dishes or trying to locate local street food favorites like Burmese-style Atho and Egg Bhejo—it was excluded from the scope.
+## Run it locally
 
-## Step 3: Contribution Boundary
-To maintain strict accountability and clarity on what was built, my explicit contributions to this project are clearly defined. Drawing on my background providing freelance JavaScript services and engineering responsive web interfaces, my boundaries for this repository include:
+Any static file server works:
 
-* **UI Architecture:** Designed and coded the complete visual structure of the Foodhub website.
-* **Responsive Execution:** Authored all custom CSS, explicitly owning the cross-device compatibility and styling.
-* **Interactivity:** Implemented the core JavaScript logic needed for menu toggling and navigation.
-* *(What falls outside the boundary: I intentionally did not build a backend database or API for this iteration, keeping the focus 100% on frontend execution and user experience).*
-
-## Step 4: The Core First
-The foundation of this project is the **Menu Display and Navigation Flow**. 
-
-Instead of getting distracted by secondary polish or unnecessary features, the initial build focused entirely on the core working parts:
-1.  Loading the page rapidly.
-2.  Displaying the food categories clearly.
-3.  Ensuring the user could navigate the site flawlessly.
-
-Only after this main logic worked from start to finish were additional visual refinements, hover states, and design polish added. This approach ensures the project is stable, functional, and easy to explain.
-
----
-
-## 🚀 Getting Started
-
-To run and view the core project locally:
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project.git](https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project.git)
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd MPA-Cuisine-Wonders-Project
-   cd "MPA Hotel Project/foodhub-restaurant-website"
-   ```
-3. Open `index.html` in your preferred web browser. Because the core relies on fundamental web technologies, there are no `npm install` commands or complex build steps required.
+```bash
+python3 -m http.server 5173
+# then open http://localhost:5173
 ```
+
+Opening `index.html` directly in a browser also works.
+
+## Project structure
+
+```
+.
+├── index.html              # the whole page
+├── assets/
+│   ├── css/
+│   │   ├── base.css        # design tokens, reset, layout, header, hero, footer
+│   │   ├── components.css  # buttons, cards, menu, cart drawer, forms
+│   │   └── responsive.css  # breakpoints
+│   ├── js/
+│   │   ├── menu-data.js    # dish list — edit prices and dishes here
+│   │   ├── store.js        # localStorage wrapper, price formatting, toast
+│   │   ├── menu.js         # renders the menu, filters and search
+│   │   ├── cart.js         # takeaway cart and drawer
+│   │   ├── booking.js      # booking validation and confirmation
+│   │   └── main.js         # navigation and scroll state
+│   └── images/
+├── netlify.toml            # publish config + cache headers
+└── README.md
+```
+
+## Editing the menu
+
+Everything about a dish lives in `assets/js/menu-data.js`:
+
+```js
+{
+  id: 'atho',
+  name: 'Atho',
+  price: 120,
+  category: 'street',   // street | starters | mains | desserts | drinks
+  veg: false,
+  description: '…',
+  image: 'assets/images/food1.png',
+  imageAlt: 'A bowl of Atho noodles with lime and coriander'
+}
+```
+
+The grid, filters, search and cart all read from that array — no other file needs to change.
+
+## Deploying
+
+Drag the folder onto [Netlify Drop](https://app.netlify.com/drop), or connect the repository
+and let Netlify read `netlify.toml`. Any static host (GitHub Pages, Vercel, Cloudflare Pages)
+works the same way.
+
+## Data and privacy
+
+Nothing leaves the browser. Orders and bookings are stored in `localStorage` under the
+`mpa:` prefix (`mpa:cart`, `mpa:orders`, `mpa:bookings`) and are never sent anywhere.
+"Place takeaway order" and "Confirm reservation" are front-end confirmations only; a real
+deployment would replace them with API calls.
+
+## Tech
+
+HTML5 · CSS3 (custom properties, grid, flexbox) · vanilla JavaScript (ES2017, no dependencies)
+· Rubik and Monoton from Google Fonts.

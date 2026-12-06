@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPA Cuisine Wonders — Chennai street food, done right</title>
+  <meta name="description" content="MPA Cuisine Wonders serves Chennai's street-food classics — Burmese-style Atho, Egg Bhejo, Chicken 65 — alongside filter coffee and slow-cooked biryani. Browse the menu, order ahead or book a table.">
+  <meta name="theme-color" content="#1e1a42">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="MPA Cuisine Wonders — Chennai street food, done right">
+  <meta property="og:description" content="Burmese-style Atho, Egg Bhejo, Chicken 65, filter coffee and slow-cooked biryani. Browse the menu, order ahead or book a table.">
+  <meta property="og:image" content="assets/images/food1.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff5353'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>M</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Rubik:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="container">
+    <header class="site-header" id="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="MPA Cuisine Wonders — home">
+          <span class="brand-chip">
+            <img src="assets/images/logo-footer.svg" alt="" width="132" height="35" class="brand-logo">
+          </span>
+        </a>
+
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#book">Book a table</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn cart-btn" id="cart-btn" type="button"
+                  aria-haspopup="dialog" aria-controls="cart-drawer" aria-expanded="false">
+            <img src="assets/images/cart.svg" alt="" width="24" height="24">
+            <span class="cart-count" id="cart-count" aria-hidden="true">0</span>
+            <span class="sr-only">Open your order</span>
+          </button>
+          <button class="icon-btn nav-toggle" id="nav-toggle" type="button"
+                  aria-expanded="false" aria-controls="nav-list">
+            <img src="assets/images/menu.svg" alt="" width="26" height="26">
+            <span class="sr-only">Menu</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <p class="eyebrow">Chennai · since 2019</p>
+          <h1 class="hero-title">Street food from the <span class="accent">Marina</span>, served hot.</h1>
+          <p class="hero-lede">
+            Burmese-style Atho, Egg Bhejo, Chicken 65 and filter coffee brewed the way
+            the beach stalls do it — but in a room you can sit in for an hour.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">See the menu</a>
+            <a class="btn btn-ghost" href="#book">Book a table</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>Rating</dt><dd>4.8 / 5</dd></div>
+            <div><dt>On the menu</dt><dd>14 dishes</dd></div>
+            <div><dt>Open till</dt><dd>11 pm</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/food1.png" alt="A bowl of Atho noodles garnished with lime and coriander" width="520" height="520" class="hero-img">
+          <img src="assets/images/ring.svg" alt="" class="deco deco-ring" aria-hidden="true">
+          <img src="assets/images/dialog-1.svg" alt="" class="deco deco-dialog" aria-hidden="true">
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="about-media">
+          <img src="assets/images/about-image.jpg" alt="The MPA Cuisine Wonders kitchen, with a cook plating a dish" width="520" height="420" loading="lazy" class="about-img">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About us</p>
+          <h2 class="section-title" id="about-title">One family kitchen, two cuisines</h2>
+          <p>
+            MPA started as a single griddle outside a lodge in Triplicane, selling Atho to
+            people coming off the night bus. Six years later the griddle is still the same;
+            the room around it is bigger, and the menu has grown to include Tamil classics
+            and a few Burmese dishes that never left the family.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Cooked to order.</strong> Nothing sits under a lamp — every plate goes out within ten minutes.</li>
+            <li><strong>Local sourcing.</strong> Vegetables and greens come in daily from the Koyambedu market.</li>
+            <li><strong>No shortcuts.</strong> Coconut milk pressed in-house, masalas ground every morning.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <p class="eyebrow">What we do</p>
+        <h2 class="section-title" id="services-title">Three ways to eat with us</h2>
+        <ul class="service-grid">
+          <li class="service-card">
+            <img src="assets/images/dialog-2.svg" alt="" aria-hidden="true" class="service-icon">
+            <h3>Dine in</h3>
+            <p>A 40-seat room with fans, cold water on the table and no rush. Walk in or reserve ahead.</p>
+            <a href="#book" class="link-arrow">Reserve a table</a>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/dialog-1.svg" alt="" aria-hidden="true" class="service-icon">
+            <h3>Takeaway</h3>
+            <p>Build your order here and collect from the counter, packed so it still steams on the way home.</p>
+            <a href="#menu" class="link-arrow">Start an order</a>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/dialog-2.svg" alt="" aria-hidden="true" class="service-icon">
+            <h3>Catering</h3>
+            <p>Weddings, hostel nights, office lunches — from 30 to 300 plates, Atho counter included.</p>
+            <a href="#contact" class="link-arrow">Ask about catering</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section menu" id="menu" aria-labelledby="menu-title">
+        <div class="menu-head">
+          <div>
+            <p class="eyebrow">The menu</p>
+            <h2 class="section-title" id="menu-title">What people come back for</h2>
+          </div>
+          <div class="menu-search">
+            <label class="sr-only" for="menu-search">Search the menu</label>
+            <input type="search" id="menu-search" name="menu-search" placeholder="Search dishes…" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="group" aria-label="Filter dishes by category" id="filter-tabs">
+          <button class="filter-tab is-active" type="button" data-category="all" aria-pressed="true">All</button>
+          <button class="filter-tab" type="button" data-category="street" aria-pressed="false">Street food</button>
+          <button class="filter-tab" type="button" data-category="starters" aria-pressed="false">Starters</button>
+          <button class="filter-tab" type="button" data-category="mains" aria-pressed="false">Mains</button>
+          <button class="filter-tab" type="button" data-category="desserts" aria-pressed="false">Desserts</button>
+          <button class="filter-tab" type="button" data-category="drinks" aria-pressed="false">Drinks</button>
+        </div>
+
+        <p class="menu-live" id="menu-live" role="status" aria-live="polite"></p>
+        <ul class="menu-grid" id="menu-grid"></ul>
+        <p class="menu-empty" id="menu-empty" hidden>Nothing matches that search. Try “atho”, “biryani” or clear the filter.</p>
+      </section>
+
+      <section class="section booking" id="book" aria-labelledby="book-title">
+        <div class="booking-copy">
+          <p class="eyebrow">Reservations</p>
+          <h2 class="section-title" id="book-title">Book a table</h2>
+          <p>
+            Tables are held for 20 minutes past the booking time. Parties bigger than eight,
+            call us on <a href="tel:+919000012345">+91 90000 12345</a>.
+          </p>
+          <ul class="booking-facts">
+            <li><strong>Lunch</strong> 12 – 3:30 pm · <strong>Dinner</strong> 6:30 – 11 pm</li>
+            <li>Triplicane High Road, opposite the temple tank</li>
+            <li>Card, UPI and cash accepted</li>
+          </ul>
+        </div>
+
+        <div class="booking-panel">
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="field">
+              <label for="bk-name">Your name</label>
+              <input type="text" id="bk-name" name="name" autocomplete="name" required aria-describedby="err-name">
+              <p class="field-error" id="err-name"></p>
+            </div>
+
+            <div class="field">
+              <label for="bk-phone">Phone number</label>
+              <input type="tel" id="bk-phone" name="phone" inputmode="tel" autocomplete="tel"
+                     placeholder="98765 43210" required aria-describedby="err-phone">
+              <p class="field-error" id="err-phone"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="bk-date">Date</label>
+                <input type="date" id="bk-date" name="date" required aria-describedby="err-date">
+                <p class="field-error" id="err-date"></p>
+              </div>
+              <div class="field">
+                <label for="bk-time">Time</label>
+                <select id="bk-time" name="time" required aria-describedby="err-time">
+                  <option value="">Choose a slot</option>
+                  <option>12:00 pm</option>
+                  <option>12:30 pm</option>
+                  <option>1:00 pm</option>
+                  <option>1:30 pm</option>
+                  <option>2:00 pm</option>
+                  <option>6:30 pm</option>
+                  <option>7:00 pm</option>
+                  <option>7:30 pm</option>
+                  <option>8:00 pm</option>
+                  <option>8:30 pm</option>
+                  <option>9:00 pm</option>
+                  <option>10:00 pm</option>
+                </select>
+                <p class="field-error" id="err-time"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="bk-size">Party size</label>
+              <select id="bk-size" name="size" required aria-describedby="err-size">
+                <option value="1">1 person</option>
+                <option value="2" selected>2 people</option>
+                <option value="3">3 people</option>
+                <option value="4">4 people</option>
+                <option value="5">5 people</option>
+                <option value="6">6 people</option>
+                <option value="7">7 people</option>
+                <option value="8">8 people</option>
+              </select>
+              <p class="field-error" id="err-size"></p>
+            </div>
+
+            <div class="field">
+              <label for="bk-notes">Anything we should know? <span class="optional">(optional)</span></label>
+              <textarea id="bk-notes" name="notes" rows="3" placeholder="Allergies, a high chair, birthday cake…"></textarea>
+            </div>
+
+            <p class="form-status" id="booking-status" role="alert"></p>
+            <button class="btn btn-primary btn-block" type="submit">Confirm reservation</button>
+          </form>
+
+          <div class="booking-confirm" id="booking-confirm" hidden tabindex="-1">
+            <p class="eyebrow">Table booked</p>
+            <h3>See you then.</h3>
+            <dl class="confirm-details" id="confirm-details"></dl>
+            <p class="confirm-note">We've saved your booking in this browser. Need to change it? Call us and quote the reference.</p>
+            <button class="btn btn-ghost" type="button" id="booking-again">Book another table</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials" aria-labelledby="testi-title">
+        <h2 class="section-title" id="testi-title">From the counter</h2>
+        <ul class="testi-grid">
+          <li class="testi-card">
+            <img src="assets/images/testimonials1.jpg" alt="" width="56" height="56" class="testi-avatar" loading="lazy">
+            <blockquote>“The Atho here tastes like the one I ate at the beach in 2011. I drive from Adyar for it.”</blockquote>
+            <p class="testi-name">Ramya S. <span>Regular since 2021</span></p>
+          </li>
+          <li class="testi-card">
+            <img src="assets/images/testimonials2.jpg" alt="" width="56" height="56" class="testi-avatar" loading="lazy">
+            <blockquote>“Egg Bhejo and a filter coffee, every Tuesday. Staff remember what I order.”</blockquote>
+            <p class="testi-name">Naveen K. <span>Triplicane</span></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Find us</p>
+          <h2 class="section-title" id="contact-title">MPA Cuisine Wonders</h2>
+          <address class="contact-block">
+            <p>No. 24, Triplicane High Road<br>Chennai 600005, Tamil Nadu</p>
+            <p><a href="tel:+919000012345">+91 90000 12345</a><br>
+              <a href="mailto:hello@mpacuisine.example">hello@mpacuisine.example</a></p>
+            <p>Open daily, 11:30 am – 11 pm</p>
+          </address>
+        </div>
+        <div class="contact-map">
+          <a class="map-link" href="https://www.openstreetmap.org/search?query=Triplicane%20High%20Road%20Chennai" target="_blank" rel="noopener noreferrer">
+            <span>Open the location in maps</span>
+            <img src="assets/images/arrow.svg" alt="" aria-hidden="true">
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="brand-chip">
+        <img src="assets/images/logo-footer.svg" alt="MPA Cuisine Wonders" width="132" height="35">
+      </span>
+      <p>© <span id="year">2026</span> MPA Cuisine Wonders. Built as a frontend portfolio project.</p>
+      <ul class="footer-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#book">Reservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </footer>
+  </div>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-head">
+      <h2 id="cart-title">Your order</h2>
+      <button class="icon-btn" type="button" id="cart-close">
+        <span aria-hidden="true" class="close-x">×</span>
+        <span class="sr-only">Close your order</span>
+      </button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <p class="cart-empty" id="cart-empty">Nothing added yet — tap “Add” on any dish.</p>
+    <div class="cart-foot">
+      <p class="cart-total-row"><span>Subtotal</span> <strong id="cart-total">₹0</strong></p>
+      <p class="cart-note">Pay at the counter. Prices include taxes.</p>
+      <button class="btn btn-primary btn-block" type="button" id="cart-checkout" disabled>Place takeaway order</button>
+      <button class="btn btn-text" type="button" id="cart-clear">Clear order</button>
+    </div>
+  </aside>
+
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+
+  <script src="assets/js/menu-data.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/menu.js" defer></script>
+  <script src="assets/js/cart.js" defer></script>
+  <script src="assets/js/booking.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
